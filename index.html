@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A personal portfolio website." />
+  <title>Your Name | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">your<span>space.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, WELCOME TO MY SPACE</p>
+        <h1>Hi, I'm <span>Your Name.</span><br>I'm a curious learner.</h1>
+        <p class="intro">I enjoy learning new things, building creative projects, and turning ideas into something meaningful.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative profile card">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="avatar">✿</div>
+          <p class="card-kicker">A LITTLE ABOUT ME</p>
+          <h2>Creative mind.<br>Curious heart.</h2>
+          <p class="card-note">Learning • Creating • Growing</p>
+        </div>
+        <span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✧</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>A little <span>about me</span></h2></div>
+      <div class="about-panel">
+        <p>I'm a student who loves exploring ideas and developing new skills. I believe every small project is a chance to learn, improve, and express creativity.</p>
+        <p>Outside of studying, I enjoy [add your hobbies here]. I'm always excited to take on a new challenge and learn something useful.</p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I CAN DO</p><h2>My <span>skills</span></h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Web Development</h3><p>HTML, CSS, JavaScript</p></article>
+        <article class="skill-card"><div class="skill-icon">✎</div><h3>Creative Thinking</h3><p>Ideas, design, problem solving</p></article>
+        <article class="skill-card"><div class="skill-icon">◎</div><h3>Teamwork</h3><p>Communication and collaboration</p></article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading"><p class="eyebrow">A FEW THINGS I'VE MADE</p><h2>Featured <span>projects</span></h2></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-art art-one">01</div><div class="project-info"><h3>My First Website</h3><p>A simple responsive website made with HTML and CSS.</p><span class="tag">HTML · CSS</span></div></article>
+        <article class="project-card"><div class="project-art art-two">02</div><div class="project-info"><h3>Creative Landing Page</h3><p>A clean landing page concept with a modern layout.</p><span class="tag">HTML · CSS · JS</span></div></article>
+        <article class="project-card"><div class="project-art art-three">03</div><div class="project-info"><h3>Coming Soon</h3><p>Add your next project here and share what you learned.</p><span class="tag">Your next idea</span></div></article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-box">
+        <p class="eyebrow">LET'S CONNECT</p><h2>Have an idea?<br><span>Let's talk.</span></h2>
+        <p>I'm always happy to connect, learn, and share ideas.</p>
+        <a class="button primary" href="mailto:your.email@example.com">Email me</a>
+        <p class="small-note">Replace this email address with your own before publishing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home">your<span>space.</span></a><p>Made with care · <span id="year"></span></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
